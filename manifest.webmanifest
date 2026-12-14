@@ -1,0 +1,19 @@
+{
+  "name": "زاد الصائم",
+  "short_name": "زاد الصائم",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#03271e",
+  "theme_color": "#03271e",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
